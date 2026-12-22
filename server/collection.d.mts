@@ -1,0 +1,14 @@
+import type { Placement, Token, Detail } from "../src/data";
+export const WINGS: string[];
+export const INDEX_NAMES: Record<string, string>;
+export const INDEX_SYMBOLS: Record<string, string>;
+export const START_VALUE: number;
+export function classify(t: Token, d?: Detail): "east" | "west" | "ne" | "nw";
+export function arrange(tokens: Token[], details: Record<string, Detail>, daily?: string, prev?: Placement[]): Placement[];
+export function pickDaily(tokens: Token[], now?: number): string;
+export function wingMembers(placements: Placement[], priceOf: (a: string) => number): Record<string, string[]>;
+export function shareValue(units: Record<string, number>, priceOf: (a: string) => number): number;
+export function equalUnits(members: string[], value: number, priceOf: (a: string) => number): Record<string, number>;
+export function weightsNow(units: Record<string, number>, priceOf: (a: string) => number): Record<string, number>;
+export function museumValue(wingUnits: Record<string, number>, wingValues: Record<string, number>): number;
+export function toUnits(amount: number, decimals?: number): string;

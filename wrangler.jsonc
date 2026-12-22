@@ -1,0 +1,6 @@
+{
+  // The Montra Museum: a static Cloudflare Pages site + one Pages Function (/api/img, a CORS-safe logo proxy)
+  "name": "montramuseum",
+  "pages_build_output_dir": "dist",
+  "compatibility_date": "2026-11-01"
+}
