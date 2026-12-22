@@ -217,6 +217,7 @@ blender/tex/              source textures (Poly Haven, CC0)
 scripts/                  snapshot, shopper build, film capture and tests
 docs/DATA.md              data and privacy
 docs/screens/             screenshots and the film preview
+NOTICE                    third-party assets and licences
 ```
 
 ## Data and privacy
@@ -242,7 +243,7 @@ Read the full note in [docs/DATA.md](docs/DATA.md).
 - Fonts: Instrument Serif, Inter and JetBrains Mono, under the SIL OFL.
 - Source textures in `blender/tex` are from Poly Haven, CC0. Site textures are included under their original licences.
 
-The code is MIT licensed. The brand assets, textures and token artwork are not.
+The code is MIT licensed. The brand assets, textures and token artwork are not; see [NOTICE](NOTICE).
 
 <img src="docs/author.jpg" width="56" height="56" alt="@ash_anomage">
 

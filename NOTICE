@@ -1,0 +1,10 @@
+# Third-party assets and notices
+
+The MIT licence in [LICENSE](LICENSE) covers the source code of The Montra Museum. The following assets are not covered by that licence:
+
+- The Montra name, logo and brand assets remain the property of Montra.
+- Token names, logos and descriptions remain the property of their owners.
+- The visitor character is Microsoft Rocketbox "Business_Male_02", Copyright (c) 2020 Microsoft, released under the MIT License. The full notice is in `public/shop/LICENSE-rocketbox.txt`.
+- Source textures in `blender/tex` are from Poly Haven (polyhaven.com), CC0.
+- Textures in `public/tex` and fonts in `public/fonts` are used under their own licences. Fonts: Instrument Serif, Inter and JetBrains Mono, under the SIL Open Font License.
+- The launch film is a promotional asset for this project.
