@@ -1,4 +1,4 @@
-﻿# The Montra Museum
+# The Montra Museum
 
 **Walk through the top 50 tokens on Montra. Fill a trolley. Launch a composite. Every number is live.**
 
@@ -8,7 +8,7 @@
 
 [Live site](https://montramuseum.fun/) &nbsp;·&nbsp; [Source](https://github.com/ashanomage/montramuseum) &nbsp;·&nbsp; [Release v1.0.0](https://github.com/ashanomage/montramuseum/releases/tag/v1.0.0)
 
-![The Montra Museum rotunda](https://raw.githubusercontent.com/ashanomage/montramuseum/main/docs/screens/02-rotunda.jpg)
+![The Montra Museum rotunda](https://cdn.jsdelivr.net/gh/ashanomage/montramuseum@4c952a87580f98b7a1e832cc30880d1b10609af0/docs/screens/02-rotunda.jpg)
 
 ## What it is
 
@@ -24,30 +24,30 @@ The building opens instantly from a public catalogue snapshot, then every number
 
 | The doors | The Trading Floor |
 | --- | --- |
-| ![The doors](https://raw.githubusercontent.com/ashanomage/montramuseum/main/docs/screens/01-intro.jpg) | ![The Trading Floor](https://raw.githubusercontent.com/ashanomage/montramuseum/main/docs/screens/03-trading-floor.jpg) |
+| ![The doors](https://cdn.jsdelivr.net/gh/ashanomage/montramuseum@4c952a87580f98b7a1e832cc30880d1b10609af0/docs/screens/01-intro.jpg) | ![The Trading Floor](https://cdn.jsdelivr.net/gh/ashanomage/montramuseum@4c952a87580f98b7a1e832cc30880d1b10609af0/docs/screens/03-trading-floor.jpg) |
 
 | The Vault | The AI Wing |
 | --- | --- |
-| ![The Vault](https://raw.githubusercontent.com/ashanomage/montramuseum/main/docs/screens/10-vault.jpg) | ![The AI Wing](https://raw.githubusercontent.com/ashanomage/montramuseum/main/docs/screens/11-ai-wing.jpg) |
+| ![The Vault](https://cdn.jsdelivr.net/gh/ashanomage/montramuseum@4c952a87580f98b7a1e832cc30880d1b10609af0/docs/screens/10-vault.jpg) | ![The AI Wing](https://cdn.jsdelivr.net/gh/ashanomage/montramuseum@4c952a87580f98b7a1e832cc30880d1b10609af0/docs/screens/11-ai-wing.jpg) |
 
 | The Meme Wing | The Builders' Hall |
 | --- | --- |
-| ![The Meme Wing](https://raw.githubusercontent.com/ashanomage/montramuseum/main/docs/screens/12-meme-wing.jpg) | ![The Builders' Hall](https://raw.githubusercontent.com/ashanomage/montramuseum/main/docs/screens/13-builders-hall.jpg) |
+| ![The Meme Wing](https://cdn.jsdelivr.net/gh/ashanomage/montramuseum@4c952a87580f98b7a1e832cc30880d1b10609af0/docs/screens/12-meme-wing.jpg) | ![The Builders' Hall](https://cdn.jsdelivr.net/gh/ashanomage/montramuseum@4c952a87580f98b7a1e832cc30880d1b10609af0/docs/screens/13-builders-hall.jpg) |
 
 | Checkout | A wing index |
 | --- | --- |
-| ![Checkout](https://raw.githubusercontent.com/ashanomage/montramuseum/main/docs/screens/04-checkout.jpg) | ![Wing index](https://raw.githubusercontent.com/ashanomage/montramuseum/main/docs/screens/06-index.jpg) |
+| ![Checkout](https://cdn.jsdelivr.net/gh/ashanomage/montramuseum@4c952a87580f98b7a1e832cc30880d1b10609af0/docs/screens/04-checkout.jpg) | ![Wing index](https://cdn.jsdelivr.net/gh/ashanomage/montramuseum@4c952a87580f98b7a1e832cc30880d1b10609af0/docs/screens/06-index.jpg) |
 
 | Trade at an exhibit | The map |
 | --- | --- |
-| ![Trade panel](https://raw.githubusercontent.com/ashanomage/montramuseum/main/docs/screens/05-trade.jpg) | ![The map](https://raw.githubusercontent.com/ashanomage/montramuseum/main/docs/screens/07-map.jpg) |
+| ![Trade panel](https://cdn.jsdelivr.net/gh/ashanomage/montramuseum@4c952a87580f98b7a1e832cc30880d1b10609af0/docs/screens/05-trade.jpg) | ![The map](https://cdn.jsdelivr.net/gh/ashanomage/montramuseum@4c952a87580f98b7a1e832cc30880d1b10609af0/docs/screens/07-map.jpg) |
 
-![The directory](https://raw.githubusercontent.com/ashanomage/montramuseum/main/docs/screens/14-directory.jpg)
+![The directory](https://cdn.jsdelivr.net/gh/ashanomage/montramuseum@4c952a87580f98b7a1e832cc30880d1b10609af0/docs/screens/14-directory.jpg)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ashanomage/montramuseum/main/docs/screens/08-phone.jpg" width="250" alt="Shopping on a phone">
+  <img src="https://cdn.jsdelivr.net/gh/ashanomage/montramuseum@4c952a87580f98b7a1e832cc30880d1b10609af0/docs/screens/08-phone.jpg" width="250" alt="Shopping on a phone">
   &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/ashanomage/montramuseum/main/docs/screens/09-phone-checkout.jpg" width="250" alt="Checkout on a phone">
+  <img src="https://cdn.jsdelivr.net/gh/ashanomage/montramuseum@4c952a87580f98b7a1e832cc30880d1b10609af0/docs/screens/09-phone-checkout.jpg" width="250" alt="Checkout on a phone">
 </p>
 
 All screenshots are live captures from [montramuseum.fun](https://montramuseum.fun).
@@ -153,9 +153,9 @@ Shipped 22 and 23 December 2026.
 
 ## Launch film
 
-<p align="center"><img src="https://raw.githubusercontent.com/ashanomage/montramuseum/main/docs/screens/17-film-one-signature.jpg" width="560" alt="One signature launch in the film"></p>
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/ashanomage/montramuseum@4c952a87580f98b7a1e832cc30880d1b10609af0/docs/screens/17-film-one-signature.jpg" width="560" alt="One signature launch in the film"></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/ashanomage/montramuseum/main/docs/screens/preview.gif" width="480" alt="The Montra Museum launch film preview"></p>
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/ashanomage/montramuseum@4c952a87580f98b7a1e832cc30880d1b10609af0/docs/screens/preview.gif" width="480" alt="The Montra Museum launch film preview"></p>
 
 <p align="center"><a href="https://github.com/ashanomage/montramuseum/releases/download/v1.0.0/montra-museum-now-open-for-shopping-1080p.mp4"><b>Watch the 65 second launch film, 1080p, MP4 (29 MB)</b></a></p>
 
@@ -168,11 +168,11 @@ More stills from the film:
 
 | Marble and gold | Take what you believe in |
 | --- | --- |
-| ![Marble and gold](https://raw.githubusercontent.com/ashanomage/montramuseum/main/docs/screens/15-film-marble-and-gold.jpg) | ![Take what you believe in](https://raw.githubusercontent.com/ashanomage/montramuseum/main/docs/screens/16-film-trolley.jpg) |
+| ![Marble and gold](https://cdn.jsdelivr.net/gh/ashanomage/montramuseum@4c952a87580f98b7a1e832cc30880d1b10609af0/docs/screens/15-film-marble-and-gold.jpg) | ![Take what you believe in](https://cdn.jsdelivr.net/gh/ashanomage/montramuseum@4c952a87580f98b7a1e832cc30880d1b10609af0/docs/screens/16-film-trolley.jpg) |
 
 | Trade at the exhibit | The museum re-ranks |
 | --- | --- |
-| ![Trade in the film](https://raw.githubusercontent.com/ashanomage/montramuseum/main/docs/screens/18-film-trade.jpg) | ![The museum re-ranks](https://raw.githubusercontent.com/ashanomage/montramuseum/main/docs/screens/19-film-rerank.jpg) |
+| ![Trade in the film](https://cdn.jsdelivr.net/gh/ashanomage/montramuseum@4c952a87580f98b7a1e832cc30880d1b10609af0/docs/screens/18-film-trade.jpg) | ![The museum re-ranks](https://cdn.jsdelivr.net/gh/ashanomage/montramuseum@4c952a87580f98b7a1e832cc30880d1b10609af0/docs/screens/19-film-rerank.jpg) |
 
 ## How it works
 
@@ -327,7 +327,7 @@ Read the full note in [docs/DATA.md](docs/DATA.md).
 
 The code is MIT licensed. The brand assets, textures and token artwork are not; see [NOTICE](NOTICE).
 
-<img src="https://raw.githubusercontent.com/ashanomage/montramuseum/main/docs/author.jpg" width="56" height="56" alt="@ash_anomage">
+<img src="https://cdn.jsdelivr.net/gh/ashanomage/montramuseum@4c952a87580f98b7a1e832cc30880d1b10609af0/docs/author.jpg" width="56" height="56" alt="@ash_anomage">
 
 Built by [@ash_anomage](https://x.com/ash_anomage) for Montra.
 
