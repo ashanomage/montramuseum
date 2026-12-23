@@ -6,11 +6,87 @@
 
 ![The Montra Museum rotunda](docs/screens/02-rotunda.jpg)
 
+## Contents
+
+- [What it is](#what-it-is)
+- [What you can do](#what-you-can-do)
+- [The building](#the-building)
+- [Controls](#controls)
+- [Release: "Now Open for Shopping"](#release-now-open-for-shopping-composites-update)
+- [The wing indexes](#the-wing-indexes)
+- [Basket score and advisor](#basket-score-and-advisor)
+- [The experience](#the-experience)
+- [Launch film](#launch-film)
+- [How it works](#how-it-works)
+- [Stack](#stack)
+- [Run it locally](#run-it-locally)
+- [Deploy](#deploy)
+- [Testing and status](#testing-and-status)
+- [Contract addresses used](#contract-addresses-used-all-public)
+- [Project structure](#project-structure)
+- [Data and privacy](#data-and-privacy)
+- [Credits](#credits)
+
 ## What it is
 
-The Montra Museum is a walkable 3D museum in the browser showing the top 50 tokens on Montra. Every exhibit has its own wall with live market cap, chart, holders, trades and story. Visitors walk around with a trolley, take tokens off the exhibits, get a score for their basket, and can launch it as a real Montra composite from their own wallet. They can also buy and sell any token at its exhibit.
+**The Montra Museum is a walkable 3D museum in the browser showing the top 50 tokens on Montra. Every exhibit has its own wall with live market cap, chart, holders, trades and story.**
 
-The museum never holds funds or keys. Every transaction is built in the browser and signed in the visitor's own wallet.
+Visitors walk the marble halls as a gentleman in a navy suit pushing a brass-and-walnut trolley. They take tokens off the exhibits, weigh them at the checkout desk, get a score and written advice for their basket, and can launch that basket as a real Montra composite from their own wallet. They can also buy and sell any token at its exhibit without leaving the room.
+
+A Montra composite is one token that holds a basket of Montra tokens. The museum turns choosing one into a walk: pick up what you believe in, see what the basket is made of, and launch it in one signature.
+
+The building opens instantly from a public catalogue snapshot, then every number goes live on its own. The museum never holds funds or keys. Every transaction is built in the browser, simulated first and signed in the visitor's own wallet.
+
+## What you can do
+
+- **Walk the whole museum.** Seven connected rooms: a timeline vestibule, the rotunda with MONTRA under the oculus, the Vault for ranks two to eleven, and four wings for markets, AI, memes and builders. Click the floor to walk there, use the map to jump to a wing, or open the directory to search all 50 exhibits.
+- **Read an exhibit wall.** Each token has its own wall with its own description, live market cap, 24 hour chart, holders, trades, volume, trading fee, burns, socials and a trade link. A brazier burns beside any token that has burned supply, sized by how much was burned.
+- **Shop with a trolley.** Walk up to an exhibit and press `E` (or tap Grab) to take its token. The trolley fills with coins and a bottom cart bar keeps count. "Exit shop" puts the trolley away and the character stays.
+- **Weigh the basket at the checkout desk.** The redesigned checkout has an allocation bar, weight steppers, equal or by-size weighting, a basket score with a breakdown, written notes, an order summary and a share price of $1, $10, $100 or your own.
+- **Launch it in one signature.** HYPE in, composite out: one click and one signature buys every token in the basket, creates the composite, sends the creator their share and returns the HYPE that was not needed. If any step fails, the whole transaction is undone and only the network fee is spent.
+- **Trade at any exhibit.** Press `T` while shopping, or open Trade on an exhibit, to buy or sell the token against Montra's own pools with live quotes, price impact, minimum received and a 1%, 3% or 5% slippage limit.
+- **Watch the wing indexes.** Every room is also a live index (`$VAULT`, `$FLOOR`, `$AIWING`, `$MEMES`, `$BUILD`, `$HOUSE`) and `$MUSEUM` is a composite of composites. Their values, charts and rebalance marks are on boards in the building and in the index panel. A visitor can launch any wing as a real composite.
+- **Use it on a phone.** The museum has touch controls, a phone layout for the checkout and the launch result, and the wing name no longer overlaps the controls hint.
+
+## The building
+
+| Room | What is there |
+| --- | --- |
+| **A Timeline** (vestibule) | Eight moments, from launch day to today. |
+| **The Rotunda** | MONTRA under the oculus, the burn ring, the checkout desk and the `$MUSEUM` index board. |
+| **The Vault** | Ranks two to eleven, under glass. |
+| **The Trading Floor** | Perps, markets, liquidity and the desks behind them. |
+| **The AI Wing** | Agents, models and machines. |
+| **The Meme Wing** | Cats, birds, eggs and other legends. |
+| **The Builders' Hall** | Protocols, privacy and the tools people build on. |
+
+The repository ships the WebP lightmaps, not the large PNGs. `blender/build.py` is the source of the architecture: it models the vestibule, rotunda, vault and four wings, bakes lighting into one lightmap per room and writes the layout the app uses for exhibits and walking.
+
+```bash
+blender -b -P blender/build.py -- --samples 512 --res 2048
+bash scripts/compress.sh   # PNG lightmaps to WebP
+```
+
+`--export-only` re-exports the building without rebaking after lettering or layout changes. See [blender/README.md](blender/README.md).
+
+## Controls
+
+| Input | Action |
+| --- | --- |
+| `W` / `S` | Walk forward and back |
+| `A` / `D` | Turn |
+| `Shift` | Run |
+| Mouse drag | Look around |
+| Click the floor | Walk there |
+| `E` | Grab the token at the exhibit in front of you (shopping mode) |
+| `T` | Open the trade panel for the exhibit in front of you |
+| `M` | Open the map |
+| `Ctrl K` or `Cmd K` | Open the directory |
+| `Esc` | Close the open panel |
+| Basket button or cart bar | Open the checkout desk |
+| `Shop` / `Exit shop` | Switch shopping mode; Exit shop puts the trolley away and the character stays |
+
+On a phone: thumb pad to walk, drag to look, and tap Grab or Trade at an exhibit.
 
 ## Release: "Now Open for Shopping" (Composites update)
 
@@ -42,7 +118,7 @@ Built 19 to 23 December 2026. Latest work shipped 22 and 23 December 2026.
 
 - The visitor is now a realistic man in a navy suit, replacing the bronze figure. Both hands hold the trolley.
 - Model: Microsoft Rocketbox "Business_Male_02", MIT licence. The licence notice is in `public/shop/LICENSE-rocketbox.txt` and must stay in the repository.
-- The walk, idle and pick-up animations were transferred with `scripts/build-shopper.py` (Blender).
+- The walk, idle and pick-up animations were transferred with `scripts/build-shopper.py` (Blender) into `public/shop/gentleman.glb` and `public/shop/moves.glb`.
 
 ### Gameplay and interface
 
@@ -63,6 +139,39 @@ Built 19 to 23 December 2026. Latest work shipped 22 and 23 December 2026.
 - The museum re-ranks itself every 30 minutes. Tokens keep their places and the indexes carry on unbroken.
 - Wallets: browser wallets, WalletConnect by QR code, and links that open the site in phone wallet apps.
 - Performance work: merged trolley geometry, no physics engine, wall textures drawn one at a time.
+
+## The wing indexes
+
+| Index | Room | What one share holds |
+| --- | --- | --- |
+| `$MUSEUM` | Composite of composites | An equal slice of every wing's index, MONTRA's rotunda included. |
+| `$VAULT` | The Vault | Ranks two to eleven, the ten biggest tokens after MONTRA, in one basket. |
+| `$FLOOR` | The Trading Floor | Perps, markets and liquidity desks as one basket. |
+| `$AIWING` | The AI Wing | Agents, models and machines as one basket. |
+| `$MEMES` | The Meme Wing | Cats, birds, eggs and other legends as one basket. |
+| `$BUILD` | The Builders' Hall | Protocols, privacy and tools as one basket. |
+| `$HOUSE` | The Rotunda | MONTRA alone, the house under the dome. |
+
+Every index starts at $100.00 a share. Click the index chip in the header to open its panel: live value, 24 hour and 7 day change, a 1 day, 7 day or 30 day chart, and the tokens or wings one share holds. Dashed brass lines on the chart are rebalances: a re-rank moved a token in or out, and every member was reset to an equal share of the value at that moment. Between re-ranks the mix drifts with prices, as a composite's does.
+
+- The house server recomputes the indexes from live prices and keeps their history in SQLite.
+- The museum re-ranks itself every 30 minutes. A token on show keeps its place unless the newcomer that would replace it is worth at least 20% more, so two similar tokens do not swap in and out at every tick.
+- Each wing tab has "Launch this wing as a composite" and "Add the whole wing to my basket". The museum launches nothing itself: launching makes a real composite on Montra, signed by your wallet, and you become its creator.
+- `$MUSEUM` is a composite of composites to launch in the same way: launch each wing first, then a composite holding those wing composites. Or put the whole museum's top picks in your basket from the wings.
+
+## Basket score and advisor
+
+The checkout reads the basket as a recipe. As tokens go in and weights change, a rule-based advisor scores the basket out of 100, shows the breakdown and writes short notes. Every number it states says where it came from.
+
+- **Spread across wings**: how balanced the basket is across MONTRA, markets, AI, memes and builders tokens.
+- **Liquidity**: weighted pool depth, the money it takes to move each token 2%.
+- **Insider clusters**: the share of supply sitting in wallets linked by transfers, weighted by the basket.
+- **Holder rewards**: reward-paying tokens are flagged automatically as claim legs so a composite can collect them; the score uses the last 24 hours of volume.
+- **Age and holders**: how established each token is.
+- **Correlation and single-token weight**: how much the tokens move together, and whether one token takes too much of the basket.
+- **History**: a plain 7 day historical check over daily closes, with its method shown.
+
+Nothing promises a return. Ready-made baskets and whole-wing buttons give a starting point, and every weight can be changed with the steppers. A full basket holds up to 16 tokens. Copycat addresses and anything the zap cannot buy are called out before launch.
 
 ## The experience
 
@@ -163,7 +272,7 @@ The repository includes `wrangler.jsonc` and `functions/api/img.ts` for Cloudfla
 
 The repository ships the WebP lightmaps, not the large PNGs. `public/museum/config.json` is not committed; provide your own when you build.
 
-## Testing
+## Testing and status
 
 Tested:
 
