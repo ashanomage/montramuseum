@@ -251,12 +251,11 @@ The repository ships the WebP lightmaps, not the large PNGs. `public/museum/conf
 
 Tested:
 
+- Real launch and trading transactions on Elysium with HYPE, including the one-signature launch flow.
 - Launch, buy and sell through the real interface on a fork of the chain, with an ordinary wallet, a batching wallet and a phone-size layout. No page errors.
 - Baskets of 11 and 15 tokens (reward tokens included) launched in one transaction, with nothing left behind.
 - Launch and buy simulated read-only against the live chain.
 - Both live addresses load without console errors.
-
-Not tested yet: a launch or trade with real HYPE.
 
 The test and capture tools are included: `scripts/e2e-onesig.mjs`, `scripts/fork-onetap.mjs`, `scripts/fork-trade.mjs`, `scripts/fork-launch.mjs`, `scripts/live-dryrun.mjs`, `scripts/rerank-test.mjs`, `scripts/wc-wallet-test.mjs`, `scripts/film-shots.mjs` and `scripts/capture-*.mjs`.
 
